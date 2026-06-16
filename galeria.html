@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Minha Galeria</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#000;
+    color:white;
+    padding:30px;
+}
+
+h1{
+    text-align:center;
+    font-size:65px;
+    margin-bottom:40px;
+    text-shadow:
+        0 0 10px #ffffff,
+        0 0 20px #d86cff,
+        0 0 40px #b000ff,
+        0 0 60px #b000ff;
+}
+
+/* Galeria estilo Pinterest */
+
+.galeria{
+    columns:4 300px;
+    column-gap:20px;
+    max-width:1800px;
+    margin:auto;
+}
+
+.galeria img{
+    width:100%;
+    margin-bottom:20px;
+    border-radius:18px;
+    display:block;
+    transition:0.3s;
+    break-inside:avoid;
+    object-fit:cover;
+    box-shadow:0 0 15px rgba(0,0,0,.5);
+}
+
+.galeria img:hover{
+    transform:scale(1.03);
+}
+
+.voltar{
+    display:block;
+    width:fit-content;
+    margin:40px auto;
+    padding:15px 35px;
+    text-decoration:none;
+    color:white;
+    background:#8a2be2;
+    border-radius:30px;
+    font-weight:bold;
+    box-shadow:
+        0 0 10px #8a2be2,
+        0 0 25px #c84dff;
+}
+
+.voltar:hover{
+    transform:scale(1.05);
+}
+
+</style>
+
+</head>
+
+<body>
+
+    <audio autoplay loop hidden>
+        <source src="Cássia Eller - O Segundo Sol (Letra).mp3" type="audio/mpeg">
+    </audio>
+<h1>Galeria</h1>
+
+<div class="galeria">
+
+    <img src="animais.png" alt="Foto 1">
+    <img src="carro.webp" alt="Foto 2">
+    <img src="rapo.jpg" alt="Foto 3">
+    <img src="artico.jpg" alt="Foto 4">
+    <img src="the fast and the furious.jpg" alt="Foto 5">
+    <img src="x-men.webp" alt="Foto 6">
+    <img src="posa.webp" alt="Foto 7">
+    <img src="cachorro.jpg" alt="Foto 8">
+    <img src="raposa artico.avif" alt="Foto 9">
+    <img src="caramelo.jpg" alt="Foto 10">
+ <img src="sla,.jpg" alt="Foto 11">
+  <img src="raposa.jpg" alt="Foto 12">
+   <img src="p.jpg" alt="Foto 10">
+
+
+
+</div>
+
+<a href="index.html" class="voltar">← Voltar para a Página Inicial</a>
+
+</body>
+</html>

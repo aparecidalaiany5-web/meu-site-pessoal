@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meus Gostos Pessoais</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url("raposas.png");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            color: white;
+            min-height: 100vh;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.45);
+            z-index: -1;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 900px;
+            margin: 50px auto;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 50px;
+            margin-bottom: 30px;
+            text-shadow:
+                0 0 10px #fff,
+                0 0 20px #ff99ff,
+                0 0 40px #c84dff;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+
+            border: 1px solid rgba(216, 150, 255, 0.5);
+            border-radius: 20px;
+
+            padding: 25px;
+            margin-bottom: 25px;
+        }
+
+        .card h2 {
+            color: #ff9cff;
+            margin-bottom: 15px;
+        }
+
+        .card ul {
+            padding-left: 25px;
+        }
+
+        .card li {
+            margin: 8px 0;
+        }
+
+        .time-container {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            margin-top: 15px;
+        }
+
+        .escudo-time {
+            width: 140px;
+            transition: 0.3s;
+        }
+
+        .escudo-time:hover {
+            transform: scale(1.08);
+        }
+
+        .nome-time {
+            font-size: 55px;
+            font-family: Georgia, "Times New Roman", serif;
+            font-weight: bold;
+            letter-spacing: 4px;
+            color: #5ab3ff;
+            text-shadow:
+                0 0 10px #5ab3ff,
+                0 0 20px #5ab3ff,
+                0 0 35px #5ab3ff;
+        }
+
+        .voltar {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            background: #8a2be2;
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            box-shadow:
+                0 0 10px #8a2be2,
+                0 0 25px #c84dff;
+            transition: 0.3s;
+        }
+
+        .voltar:hover {
+            transform: scale(1.05);
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>💜 Meus Gostos Pessoais 💜</h1>
+
+        <div class="card">
+            <h2>Filmes Favoritos</h2>
+
+            <ul>
+                <li>As Branquelas</li>
+                <li>Como Treinar o Seu Dragão</li>
+                <li>Saga dos Vingadores</li>
+                <li>X-men</li>
+                <li>A saga Velozes e Furiosos</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Comidas Preferidas</h2>
+
+            <ul>
+                <li>Strogonoff</li>
+                <li>Lasanha</li>
+                <li>Pastel</li>
+                <li>Bolo</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Gêneros Musicais que eu escuto</h2>
+
+            <ul>
+                <li>Sertanejo</li>
+                <li>POP</li>
+                <li>Rap</li>
+                <li>MPB</li>
+                <li>Rock</li>
+                <li>Entre outros</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Livros Favoritos</h2>
+
+            <ul>
+                <li>Todas as suas (im)perfeições</li>
+                <li>Trilogia Slammed </li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Time do Coração</h2>
+
+            <div class="time-container">
+                
+                <img src="cruzeiro-escudo.webp" alt="Escudo do Cruzeiro" class="escudo-time">
+
+                <span class="nome-time">CRUZEIRO</span>
+            </div>
+        </div>
+
+        <a href="index.html" class="voltar">⬅ Voltar para a Página Inicial</a>
+
+    </div>
+
+</body>
+
+</html>
